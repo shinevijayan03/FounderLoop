@@ -7,8 +7,9 @@
 - Mode: deterministic offline provider, synthetic dataset seed `20260722`
 - Dataset: `demo-ai-assistant-v1`, 890 records across six payload files
 - Evidence boundary: contract, plumbing, safety-rule, and deterministic-demo evidence only
-- Candidate identity: pre-publication `main` worktree; the pushed commit and CI run are the
-  durable release identity, not an invented pre-commit hash
+- Verified implementation commit: `9e43160` (`main`); public repository:
+  `https://github.com/shinevijayan03/FounderLoop`. The following handoff-only commit does
+  not change runtime code.
 
 ## Result summary
 
