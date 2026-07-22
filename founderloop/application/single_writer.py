@@ -2,9 +2,10 @@
 
 from __future__ import annotations
 
+import importlib
 import os
 from pathlib import Path
-from typing import BinaryIO
+from typing import Any, BinaryIO
 
 
 class WriterLockError(RuntimeError):
@@ -53,16 +54,11 @@ class SingleWriterLock:
     def _lock(self, handle: BinaryIO) -> None:
         try:
             if os.name == "nt":
-                import msvcrt
-
-                msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+                backend: Any = importlib.import_module("msvcrt")
+                backend.locking(handle.fileno(), backend.LK_NBLCK, 1)
             else:
-                import fcntl
-
-                fcntl.flock(  # type: ignore[attr-defined]
-                    handle.fileno(),
-                    fcntl.LOCK_EX | fcntl.LOCK_NB,  # type: ignore[attr-defined]
-                )
+                backend = importlib.import_module("fcntl")
+                backend.flock(handle.fileno(), backend.LOCK_EX | backend.LOCK_NB)
         except OSError as exc:
             raise WriterLockError(
                 f"FounderLoop writer lock is already held for {self.path}"
@@ -72,10 +68,8 @@ class SingleWriterLock:
     def _unlock(handle: BinaryIO) -> None:
         handle.seek(0)
         if os.name == "nt":
-            import msvcrt
-
-            msvcrt.locking(handle.fileno(), msvcrt.LK_UNLCK, 1)
+            backend: Any = importlib.import_module("msvcrt")
+            backend.locking(handle.fileno(), backend.LK_UNLCK, 1)
         else:
-            import fcntl
-
-            fcntl.flock(handle.fileno(), fcntl.LOCK_UN)  # type: ignore[attr-defined]
+            backend = importlib.import_module("fcntl")
+            backend.flock(handle.fileno(), backend.LOCK_UN)
