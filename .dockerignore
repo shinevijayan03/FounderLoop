@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+**/__pycache__
+**/*.pyc
+**/node_modules
+**/.next
+.founderloop
+artifacts
+coverage
+htmlcov
+.pytest_cache
+.mypy_cache
+.ruff_cache

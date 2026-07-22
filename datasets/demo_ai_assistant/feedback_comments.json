@@ -1,0 +1,1208 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "demo-ai-assistant-v1",
+  "label": "synthetic_demo_only",
+  "source": "feedback_comments",
+  "records": [
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000001",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0001",
+      "occurred_at": "2026-07-20T10:00:00Z",
+      "ingested_at": "2026-07-20T10:00:02Z",
+      "session_id": "ses_demo_0001",
+      "user_ref": "usr_hmac_0001",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-001",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000002",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0002",
+      "occurred_at": "2026-07-20T10:01:00Z",
+      "ingested_at": "2026-07-20T10:01:02Z",
+      "session_id": "ses_demo_0002",
+      "user_ref": "usr_hmac_0002",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-002",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000003",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0003",
+      "occurred_at": "2026-07-20T10:02:00Z",
+      "ingested_at": "2026-07-20T10:02:02Z",
+      "session_id": "ses_demo_0003",
+      "user_ref": "usr_hmac_0003",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-003",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000004",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0004",
+      "occurred_at": "2026-07-20T10:03:00Z",
+      "ingested_at": "2026-07-20T10:03:02Z",
+      "session_id": "ses_demo_0004",
+      "user_ref": "usr_hmac_0004",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-004",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000005",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0005",
+      "occurred_at": "2026-07-20T10:04:00Z",
+      "ingested_at": "2026-07-20T10:04:02Z",
+      "session_id": "ses_demo_0005",
+      "user_ref": "usr_hmac_0005",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-005",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000006",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0006",
+      "occurred_at": "2026-07-20T10:05:00Z",
+      "ingested_at": "2026-07-20T10:05:02Z",
+      "session_id": "ses_demo_0006",
+      "user_ref": "usr_hmac_0006",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-006",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000007",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0007",
+      "occurred_at": "2026-07-20T10:06:00Z",
+      "ingested_at": "2026-07-20T10:06:02Z",
+      "session_id": "ses_demo_0007",
+      "user_ref": "usr_hmac_0007",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-007",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000008",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0008",
+      "occurred_at": "2026-07-20T10:07:00Z",
+      "ingested_at": "2026-07-20T10:07:02Z",
+      "session_id": "ses_demo_0008",
+      "user_ref": "usr_hmac_0008",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-008",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000009",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0009",
+      "occurred_at": "2026-07-20T10:08:00Z",
+      "ingested_at": "2026-07-20T10:08:02Z",
+      "session_id": "ses_demo_0009",
+      "user_ref": "usr_hmac_0009",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-009",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000000a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0010",
+      "occurred_at": "2026-07-20T10:09:00Z",
+      "ingested_at": "2026-07-20T10:09:02Z",
+      "session_id": "ses_demo_0010",
+      "user_ref": "usr_hmac_0010",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-010",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000000b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0011",
+      "occurred_at": "2026-07-20T10:10:00Z",
+      "ingested_at": "2026-07-20T10:10:02Z",
+      "session_id": "ses_demo_0011",
+      "user_ref": "usr_hmac_0011",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-011",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000000c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0012",
+      "occurred_at": "2026-07-20T10:11:00Z",
+      "ingested_at": "2026-07-20T10:11:02Z",
+      "session_id": "ses_demo_0012",
+      "user_ref": "usr_hmac_0012",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-012",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000000d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0013",
+      "occurred_at": "2026-07-20T10:12:00Z",
+      "ingested_at": "2026-07-20T10:12:02Z",
+      "session_id": "ses_demo_0013",
+      "user_ref": "usr_hmac_0013",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-013",
+        "rating": 2,
+        "qualitative_text": "The assistant answer was useful, but switching context made me abandon execution."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000000e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0014",
+      "occurred_at": "2026-07-20T10:13:00Z",
+      "ingested_at": "2026-07-20T10:13:02Z",
+      "session_id": "ses_demo_0014",
+      "user_ref": "usr_hmac_0014",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-014",
+        "rating": 2,
+        "qualitative_text": "The workflow required too many manual steps."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000000f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0015",
+      "occurred_at": "2026-07-20T10:14:00Z",
+      "ingested_at": "2026-07-20T10:14:02Z",
+      "session_id": "ses_demo_0015",
+      "user_ref": "usr_hmac_0015",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-015",
+        "rating": 2,
+        "qualitative_text": "The workflow required too many manual steps."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000010",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0016",
+      "occurred_at": "2026-07-20T10:15:00Z",
+      "ingested_at": "2026-07-20T10:15:02Z",
+      "session_id": "ses_demo_0016",
+      "user_ref": "usr_hmac_0016",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-016",
+        "rating": 2,
+        "qualitative_text": "The workflow required too many manual steps."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000011",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0017",
+      "occurred_at": "2026-07-20T10:16:00Z",
+      "ingested_at": "2026-07-20T10:16:02Z",
+      "session_id": "ses_demo_0017",
+      "user_ref": "usr_hmac_0017",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-017",
+        "rating": 2,
+        "qualitative_text": "The workflow required too many manual steps."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000012",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0018",
+      "occurred_at": "2026-07-20T10:17:00Z",
+      "ingested_at": "2026-07-20T10:17:02Z",
+      "session_id": "ses_demo_0018",
+      "user_ref": "usr_hmac_0018",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-018",
+        "rating": 2,
+        "qualitative_text": "The workflow required too many manual steps."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000013",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0019",
+      "occurred_at": "2026-07-20T10:18:00Z",
+      "ingested_at": "2026-07-20T10:18:02Z",
+      "session_id": "ses_demo_0019",
+      "user_ref": "usr_hmac_0019",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-019",
+        "rating": 2,
+        "qualitative_text": "The workflow required too many manual steps."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000014",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0020",
+      "occurred_at": "2026-07-20T10:19:00Z",
+      "ingested_at": "2026-07-20T10:19:02Z",
+      "session_id": "ses_demo_0020",
+      "user_ref": "usr_hmac_0020",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-020",
+        "rating": 2,
+        "qualitative_text": "The workflow required too many manual steps."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000015",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0021",
+      "occurred_at": "2026-07-20T10:20:00Z",
+      "ingested_at": "2026-07-20T10:20:02Z",
+      "session_id": "ses_demo_0021",
+      "user_ref": "usr_hmac_0021",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-021",
+        "rating": 2,
+        "qualitative_text": "The workflow required too many manual steps."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000016",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0022",
+      "occurred_at": "2026-07-20T10:21:00Z",
+      "ingested_at": "2026-07-20T10:21:02Z",
+      "session_id": "ses_demo_0022",
+      "user_ref": "usr_hmac_0022",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-022",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000017",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0023",
+      "occurred_at": "2026-07-20T10:22:00Z",
+      "ingested_at": "2026-07-20T10:22:02Z",
+      "session_id": "ses_demo_0023",
+      "user_ref": "usr_hmac_0023",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-023",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000018",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0024",
+      "occurred_at": "2026-07-20T10:23:00Z",
+      "ingested_at": "2026-07-20T10:23:02Z",
+      "session_id": "ses_demo_0024",
+      "user_ref": "usr_hmac_0024",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-024",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000019",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0025",
+      "occurred_at": "2026-07-20T10:24:00Z",
+      "ingested_at": "2026-07-20T10:24:02Z",
+      "session_id": "ses_demo_0025",
+      "user_ref": "usr_hmac_0025",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-025",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000001a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0026",
+      "occurred_at": "2026-07-20T10:25:00Z",
+      "ingested_at": "2026-07-20T10:25:02Z",
+      "session_id": "ses_demo_0026",
+      "user_ref": "usr_hmac_0026",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-026",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000001b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0027",
+      "occurred_at": "2026-07-20T10:26:00Z",
+      "ingested_at": "2026-07-20T10:26:02Z",
+      "session_id": "ses_demo_0027",
+      "user_ref": "usr_hmac_0027",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-027",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000001c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0028",
+      "occurred_at": "2026-07-20T10:27:00Z",
+      "ingested_at": "2026-07-20T10:27:02Z",
+      "session_id": "ses_demo_0028",
+      "user_ref": "usr_hmac_0028",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-028",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000001d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0029",
+      "occurred_at": "2026-07-20T10:28:00Z",
+      "ingested_at": "2026-07-20T10:28:02Z",
+      "session_id": "ses_demo_0029",
+      "user_ref": "usr_hmac_0029",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-029",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000001e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0030",
+      "occurred_at": "2026-07-20T10:29:00Z",
+      "ingested_at": "2026-07-20T10:29:02Z",
+      "session_id": "ses_demo_0030",
+      "user_ref": "usr_hmac_0030",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-030",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000001f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0031",
+      "occurred_at": "2026-07-20T10:30:00Z",
+      "ingested_at": "2026-07-20T10:30:02Z",
+      "session_id": "ses_demo_0031",
+      "user_ref": "usr_hmac_0031",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-031",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000020",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0032",
+      "occurred_at": "2026-07-20T10:31:00Z",
+      "ingested_at": "2026-07-20T10:31:02Z",
+      "session_id": "ses_demo_0032",
+      "user_ref": "usr_hmac_0032",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-032",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000021",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0033",
+      "occurred_at": "2026-07-20T10:32:00Z",
+      "ingested_at": "2026-07-20T10:32:02Z",
+      "session_id": "ses_demo_0033",
+      "user_ref": "usr_hmac_0033",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-033",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000022",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0034",
+      "occurred_at": "2026-07-20T10:33:00Z",
+      "ingested_at": "2026-07-20T10:33:02Z",
+      "session_id": "ses_demo_0034",
+      "user_ref": "usr_hmac_0034",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-034",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000023",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0035",
+      "occurred_at": "2026-07-20T10:34:00Z",
+      "ingested_at": "2026-07-20T10:34:02Z",
+      "session_id": "ses_demo_0035",
+      "user_ref": "usr_hmac_0035",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-035",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000024",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0036",
+      "occurred_at": "2026-07-20T10:35:00Z",
+      "ingested_at": "2026-07-20T10:35:02Z",
+      "session_id": "ses_demo_0036",
+      "user_ref": "usr_hmac_0036",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-036",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000025",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0037",
+      "occurred_at": "2026-07-20T10:36:00Z",
+      "ingested_at": "2026-07-20T10:36:02Z",
+      "session_id": "ses_demo_0037",
+      "user_ref": "usr_hmac_0037",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-037",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000026",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0038",
+      "occurred_at": "2026-07-20T10:37:00Z",
+      "ingested_at": "2026-07-20T10:37:02Z",
+      "session_id": "ses_demo_0038",
+      "user_ref": "usr_hmac_0038",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-038",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000027",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0039",
+      "occurred_at": "2026-07-20T10:38:00Z",
+      "ingested_at": "2026-07-20T10:38:02Z",
+      "session_id": "ses_demo_0039",
+      "user_ref": "usr_hmac_0039",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-039",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000028",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0040",
+      "occurred_at": "2026-07-20T10:39:00Z",
+      "ingested_at": "2026-07-20T10:39:02Z",
+      "session_id": "ses_demo_0040",
+      "user_ref": "usr_hmac_0040",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-040",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000029",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0041",
+      "occurred_at": "2026-07-20T10:40:00Z",
+      "ingested_at": "2026-07-20T10:40:02Z",
+      "session_id": "ses_demo_0041",
+      "user_ref": "usr_hmac_0041",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-041",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000002a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0042",
+      "occurred_at": "2026-07-20T10:41:00Z",
+      "ingested_at": "2026-07-20T10:41:02Z",
+      "session_id": "ses_demo_0042",
+      "user_ref": "usr_hmac_0042",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-042",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000002b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0043",
+      "occurred_at": "2026-07-20T10:42:00Z",
+      "ingested_at": "2026-07-20T10:42:02Z",
+      "session_id": "ses_demo_0043",
+      "user_ref": "usr_hmac_0043",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-043",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000002c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0044",
+      "occurred_at": "2026-07-20T10:43:00Z",
+      "ingested_at": "2026-07-20T10:43:02Z",
+      "session_id": "ses_demo_0044",
+      "user_ref": "usr_hmac_0044",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-044",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000002d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0045",
+      "occurred_at": "2026-07-20T10:44:00Z",
+      "ingested_at": "2026-07-20T10:44:02Z",
+      "session_id": "ses_demo_0045",
+      "user_ref": "usr_hmac_0045",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-045",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000002e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0046",
+      "occurred_at": "2026-07-20T10:45:00Z",
+      "ingested_at": "2026-07-20T10:45:02Z",
+      "session_id": "ses_demo_0046",
+      "user_ref": "usr_hmac_0046",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-046",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-00000000002f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0047",
+      "occurred_at": "2026-07-20T10:46:00Z",
+      "ingested_at": "2026-07-20T10:46:02Z",
+      "session_id": "ses_demo_0047",
+      "user_ref": "usr_hmac_0047",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-047",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000030",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0048",
+      "occurred_at": "2026-07-20T10:47:00Z",
+      "ingested_at": "2026-07-20T10:47:02Z",
+      "session_id": "ses_demo_0048",
+      "user_ref": "usr_hmac_0048",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-048",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000031",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0049",
+      "occurred_at": "2026-07-20T10:48:00Z",
+      "ingested_at": "2026-07-20T10:48:02Z",
+      "session_id": "ses_demo_0049",
+      "user_ref": "usr_hmac_0049",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-049",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "10000000-0000-7000-8000-000000000032",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "user_feedback",
+      "source_event_id": "demo:user_feedback:0050",
+      "occurred_at": "2026-07-20T10:49:00Z",
+      "ingested_at": "2026-07-20T10:49:02Z",
+      "session_id": "ses_demo_0050",
+      "user_ref": "usr_hmac_0050",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "feedback_id": "feedback-050",
+        "rating": 5,
+        "qualitative_text": "The assistant helped me complete the workflow."
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://feedback_comments.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  ]
+}

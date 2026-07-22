@@ -1,0 +1,3488 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "demo-ai-assistant-v1",
+  "label": "synthetic_demo_only",
+  "source": "agent_traces",
+  "records": [
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000001",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0001",
+      "occurred_at": "2026-07-20T10:00:00Z",
+      "ingested_at": "2026-07-20T10:00:02Z",
+      "session_id": "ses_demo_0001",
+      "user_ref": "usr_hmac_0001",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0001",
+        "span_id": "span-0001",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 101,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000002",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0002",
+      "occurred_at": "2026-07-20T10:01:00Z",
+      "ingested_at": "2026-07-20T10:01:02Z",
+      "session_id": "ses_demo_0002",
+      "user_ref": "usr_hmac_0002",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0002",
+        "span_id": "span-0002",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 102,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000003",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0003",
+      "occurred_at": "2026-07-20T10:02:00Z",
+      "ingested_at": "2026-07-20T10:02:02Z",
+      "session_id": "ses_demo_0003",
+      "user_ref": "usr_hmac_0003",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0003",
+        "span_id": "span-0003",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 103,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000004",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0004",
+      "occurred_at": "2026-07-20T10:03:00Z",
+      "ingested_at": "2026-07-20T10:03:02Z",
+      "session_id": "ses_demo_0004",
+      "user_ref": "usr_hmac_0004",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0004",
+        "span_id": "span-0004",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 104,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000005",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0005",
+      "occurred_at": "2026-07-20T10:04:00Z",
+      "ingested_at": "2026-07-20T10:04:02Z",
+      "session_id": "ses_demo_0005",
+      "user_ref": "usr_hmac_0005",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0005",
+        "span_id": "span-0005",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 105,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000006",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0006",
+      "occurred_at": "2026-07-20T10:05:00Z",
+      "ingested_at": "2026-07-20T10:05:02Z",
+      "session_id": "ses_demo_0006",
+      "user_ref": "usr_hmac_0006",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0006",
+        "span_id": "span-0006",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 106,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000007",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0007",
+      "occurred_at": "2026-07-20T10:06:00Z",
+      "ingested_at": "2026-07-20T10:06:02Z",
+      "session_id": "ses_demo_0007",
+      "user_ref": "usr_hmac_0007",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0007",
+        "span_id": "span-0007",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 107,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000008",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0008",
+      "occurred_at": "2026-07-20T10:07:00Z",
+      "ingested_at": "2026-07-20T10:07:02Z",
+      "session_id": "ses_demo_0008",
+      "user_ref": "usr_hmac_0008",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0008",
+        "span_id": "span-0008",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 108,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000009",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0009",
+      "occurred_at": "2026-07-20T10:08:00Z",
+      "ingested_at": "2026-07-20T10:08:02Z",
+      "session_id": "ses_demo_0009",
+      "user_ref": "usr_hmac_0009",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0009",
+        "span_id": "span-0009",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 109,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000000a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0010",
+      "occurred_at": "2026-07-20T10:09:00Z",
+      "ingested_at": "2026-07-20T10:09:02Z",
+      "session_id": "ses_demo_0010",
+      "user_ref": "usr_hmac_0010",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0010",
+        "span_id": "span-0010",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 110,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000000b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0011",
+      "occurred_at": "2026-07-20T10:10:00Z",
+      "ingested_at": "2026-07-20T10:10:02Z",
+      "session_id": "ses_demo_0011",
+      "user_ref": "usr_hmac_0011",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0011",
+        "span_id": "span-0011",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 111,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000000c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0012",
+      "occurred_at": "2026-07-20T10:11:00Z",
+      "ingested_at": "2026-07-20T10:11:02Z",
+      "session_id": "ses_demo_0012",
+      "user_ref": "usr_hmac_0012",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0012",
+        "span_id": "span-0012",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 112,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000000d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0013",
+      "occurred_at": "2026-07-20T10:12:00Z",
+      "ingested_at": "2026-07-20T10:12:02Z",
+      "session_id": "ses_demo_0013",
+      "user_ref": "usr_hmac_0013",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0013",
+        "span_id": "span-0013",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 113,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000000e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0014",
+      "occurred_at": "2026-07-20T10:13:00Z",
+      "ingested_at": "2026-07-20T10:13:02Z",
+      "session_id": "ses_demo_0014",
+      "user_ref": "usr_hmac_0014",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0014",
+        "span_id": "span-0014",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 114,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000000f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0015",
+      "occurred_at": "2026-07-20T10:14:00Z",
+      "ingested_at": "2026-07-20T10:14:02Z",
+      "session_id": "ses_demo_0015",
+      "user_ref": "usr_hmac_0015",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0015",
+        "span_id": "span-0015",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 115,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000010",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0016",
+      "occurred_at": "2026-07-20T10:15:00Z",
+      "ingested_at": "2026-07-20T10:15:02Z",
+      "session_id": "ses_demo_0016",
+      "user_ref": "usr_hmac_0016",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0016",
+        "span_id": "span-0016",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 116,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000011",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0017",
+      "occurred_at": "2026-07-20T10:16:00Z",
+      "ingested_at": "2026-07-20T10:16:02Z",
+      "session_id": "ses_demo_0017",
+      "user_ref": "usr_hmac_0017",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0017",
+        "span_id": "span-0017",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 117,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000012",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0018",
+      "occurred_at": "2026-07-20T10:17:00Z",
+      "ingested_at": "2026-07-20T10:17:02Z",
+      "session_id": "ses_demo_0018",
+      "user_ref": "usr_hmac_0018",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0018",
+        "span_id": "span-0018",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 118,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000013",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0019",
+      "occurred_at": "2026-07-20T10:18:00Z",
+      "ingested_at": "2026-07-20T10:18:02Z",
+      "session_id": "ses_demo_0019",
+      "user_ref": "usr_hmac_0019",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0019",
+        "span_id": "span-0019",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 119,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000014",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0020",
+      "occurred_at": "2026-07-20T10:19:00Z",
+      "ingested_at": "2026-07-20T10:19:02Z",
+      "session_id": "ses_demo_0020",
+      "user_ref": "usr_hmac_0020",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0020",
+        "span_id": "span-0020",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 120,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000015",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0021",
+      "occurred_at": "2026-07-20T10:20:00Z",
+      "ingested_at": "2026-07-20T10:20:02Z",
+      "session_id": "ses_demo_0021",
+      "user_ref": "usr_hmac_0021",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0021",
+        "span_id": "span-0021",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 121,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000016",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0022",
+      "occurred_at": "2026-07-20T10:21:00Z",
+      "ingested_at": "2026-07-20T10:21:02Z",
+      "session_id": "ses_demo_0022",
+      "user_ref": "usr_hmac_0022",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0022",
+        "span_id": "span-0022",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 122,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000017",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0023",
+      "occurred_at": "2026-07-20T10:22:00Z",
+      "ingested_at": "2026-07-20T10:22:02Z",
+      "session_id": "ses_demo_0023",
+      "user_ref": "usr_hmac_0023",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0023",
+        "span_id": "span-0023",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 123,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000018",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0024",
+      "occurred_at": "2026-07-20T10:23:00Z",
+      "ingested_at": "2026-07-20T10:23:02Z",
+      "session_id": "ses_demo_0024",
+      "user_ref": "usr_hmac_0024",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0024",
+        "span_id": "span-0024",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 124,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000019",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0025",
+      "occurred_at": "2026-07-20T10:24:00Z",
+      "ingested_at": "2026-07-20T10:24:02Z",
+      "session_id": "ses_demo_0025",
+      "user_ref": "usr_hmac_0025",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0025",
+        "span_id": "span-0025",
+        "operation": "agent.run",
+        "status": "error",
+        "latency_ms": 125,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000001a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0026",
+      "occurred_at": "2026-07-20T10:25:00Z",
+      "ingested_at": "2026-07-20T10:25:02Z",
+      "session_id": "ses_demo_0026",
+      "user_ref": "usr_hmac_0026",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0026",
+        "span_id": "span-0026",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 126,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000001b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0027",
+      "occurred_at": "2026-07-20T10:26:00Z",
+      "ingested_at": "2026-07-20T10:26:02Z",
+      "session_id": "ses_demo_0027",
+      "user_ref": "usr_hmac_0027",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0027",
+        "span_id": "span-0027",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 127,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000001c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0028",
+      "occurred_at": "2026-07-20T10:27:00Z",
+      "ingested_at": "2026-07-20T10:27:02Z",
+      "session_id": "ses_demo_0028",
+      "user_ref": "usr_hmac_0028",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0028",
+        "span_id": "span-0028",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 128,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000001d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0029",
+      "occurred_at": "2026-07-20T10:28:00Z",
+      "ingested_at": "2026-07-20T10:28:02Z",
+      "session_id": "ses_demo_0029",
+      "user_ref": "usr_hmac_0029",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0029",
+        "span_id": "span-0029",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 129,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000001e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0030",
+      "occurred_at": "2026-07-20T10:29:00Z",
+      "ingested_at": "2026-07-20T10:29:02Z",
+      "session_id": "ses_demo_0030",
+      "user_ref": "usr_hmac_0030",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0030",
+        "span_id": "span-0030",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 130,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.39"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000001f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0031",
+      "occurred_at": "2026-07-20T10:30:00Z",
+      "ingested_at": "2026-07-20T10:30:02Z",
+      "session_id": "ses_demo_0031",
+      "user_ref": "usr_hmac_0031",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0031",
+        "span_id": "span-0031",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 131,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000020",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0032",
+      "occurred_at": "2026-07-20T10:31:00Z",
+      "ingested_at": "2026-07-20T10:31:02Z",
+      "session_id": "ses_demo_0032",
+      "user_ref": "usr_hmac_0032",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0032",
+        "span_id": "span-0032",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 132,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000021",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0033",
+      "occurred_at": "2026-07-20T10:32:00Z",
+      "ingested_at": "2026-07-20T10:32:02Z",
+      "session_id": "ses_demo_0033",
+      "user_ref": "usr_hmac_0033",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0033",
+        "span_id": "span-0033",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 133,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000022",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0034",
+      "occurred_at": "2026-07-20T10:33:00Z",
+      "ingested_at": "2026-07-20T10:33:02Z",
+      "session_id": "ses_demo_0034",
+      "user_ref": "usr_hmac_0034",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0034",
+        "span_id": "span-0034",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 134,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000023",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0035",
+      "occurred_at": "2026-07-20T10:34:00Z",
+      "ingested_at": "2026-07-20T10:34:02Z",
+      "session_id": "ses_demo_0035",
+      "user_ref": "usr_hmac_0035",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0035",
+        "span_id": "span-0035",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 135,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000024",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0036",
+      "occurred_at": "2026-07-20T10:35:00Z",
+      "ingested_at": "2026-07-20T10:35:02Z",
+      "session_id": "ses_demo_0036",
+      "user_ref": "usr_hmac_0036",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0036",
+        "span_id": "span-0036",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 136,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000025",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0037",
+      "occurred_at": "2026-07-20T10:36:00Z",
+      "ingested_at": "2026-07-20T10:36:02Z",
+      "session_id": "ses_demo_0037",
+      "user_ref": "usr_hmac_0037",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0037",
+        "span_id": "span-0037",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 137,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000026",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0038",
+      "occurred_at": "2026-07-20T10:37:00Z",
+      "ingested_at": "2026-07-20T10:37:02Z",
+      "session_id": "ses_demo_0038",
+      "user_ref": "usr_hmac_0038",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0038",
+        "span_id": "span-0038",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 138,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000027",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0039",
+      "occurred_at": "2026-07-20T10:38:00Z",
+      "ingested_at": "2026-07-20T10:38:02Z",
+      "session_id": "ses_demo_0039",
+      "user_ref": "usr_hmac_0039",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0039",
+        "span_id": "span-0039",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 139,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000028",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0040",
+      "occurred_at": "2026-07-20T10:39:00Z",
+      "ingested_at": "2026-07-20T10:39:02Z",
+      "session_id": "ses_demo_0040",
+      "user_ref": "usr_hmac_0040",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0040",
+        "span_id": "span-0040",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 140,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000029",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0041",
+      "occurred_at": "2026-07-20T10:40:00Z",
+      "ingested_at": "2026-07-20T10:40:02Z",
+      "session_id": "ses_demo_0041",
+      "user_ref": "usr_hmac_0041",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0041",
+        "span_id": "span-0041",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 141,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000002a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0042",
+      "occurred_at": "2026-07-20T10:41:00Z",
+      "ingested_at": "2026-07-20T10:41:02Z",
+      "session_id": "ses_demo_0042",
+      "user_ref": "usr_hmac_0042",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0042",
+        "span_id": "span-0042",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 142,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000002b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0043",
+      "occurred_at": "2026-07-20T10:42:00Z",
+      "ingested_at": "2026-07-20T10:42:02Z",
+      "session_id": "ses_demo_0043",
+      "user_ref": "usr_hmac_0043",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0043",
+        "span_id": "span-0043",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 143,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000002c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0044",
+      "occurred_at": "2026-07-20T10:43:00Z",
+      "ingested_at": "2026-07-20T10:43:02Z",
+      "session_id": "ses_demo_0044",
+      "user_ref": "usr_hmac_0044",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0044",
+        "span_id": "span-0044",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 144,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000002d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0045",
+      "occurred_at": "2026-07-20T10:44:00Z",
+      "ingested_at": "2026-07-20T10:44:02Z",
+      "session_id": "ses_demo_0045",
+      "user_ref": "usr_hmac_0045",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0045",
+        "span_id": "span-0045",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 145,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000002e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0046",
+      "occurred_at": "2026-07-20T10:45:00Z",
+      "ingested_at": "2026-07-20T10:45:02Z",
+      "session_id": "ses_demo_0046",
+      "user_ref": "usr_hmac_0046",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0046",
+        "span_id": "span-0046",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 146,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000002f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0047",
+      "occurred_at": "2026-07-20T10:46:00Z",
+      "ingested_at": "2026-07-20T10:46:02Z",
+      "session_id": "ses_demo_0047",
+      "user_ref": "usr_hmac_0047",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0047",
+        "span_id": "span-0047",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 147,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000030",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0048",
+      "occurred_at": "2026-07-20T10:47:00Z",
+      "ingested_at": "2026-07-20T10:47:02Z",
+      "session_id": "ses_demo_0048",
+      "user_ref": "usr_hmac_0048",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0048",
+        "span_id": "span-0048",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 148,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000031",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0049",
+      "occurred_at": "2026-07-20T10:48:00Z",
+      "ingested_at": "2026-07-20T10:48:02Z",
+      "session_id": "ses_demo_0049",
+      "user_ref": "usr_hmac_0049",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0049",
+        "span_id": "span-0049",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 149,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000032",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0050",
+      "occurred_at": "2026-07-20T10:49:00Z",
+      "ingested_at": "2026-07-20T10:49:02Z",
+      "session_id": "ses_demo_0050",
+      "user_ref": "usr_hmac_0050",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0050",
+        "span_id": "span-0050",
+        "operation": "agent.run",
+        "status": "error",
+        "latency_ms": 150,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000033",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0051",
+      "occurred_at": "2026-07-20T10:50:00Z",
+      "ingested_at": "2026-07-20T10:50:02Z",
+      "session_id": "ses_demo_0051",
+      "user_ref": "usr_hmac_0051",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0051",
+        "span_id": "span-0051",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 151,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000034",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0052",
+      "occurred_at": "2026-07-20T10:51:00Z",
+      "ingested_at": "2026-07-20T10:51:02Z",
+      "session_id": "ses_demo_0052",
+      "user_ref": "usr_hmac_0052",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0052",
+        "span_id": "span-0052",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 152,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000035",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0053",
+      "occurred_at": "2026-07-20T10:52:00Z",
+      "ingested_at": "2026-07-20T10:52:02Z",
+      "session_id": "ses_demo_0053",
+      "user_ref": "usr_hmac_0053",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0053",
+        "span_id": "span-0053",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 153,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000036",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0054",
+      "occurred_at": "2026-07-20T10:53:00Z",
+      "ingested_at": "2026-07-20T10:53:02Z",
+      "session_id": "ses_demo_0054",
+      "user_ref": "usr_hmac_0054",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0054",
+        "span_id": "span-0054",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 154,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000037",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0055",
+      "occurred_at": "2026-07-20T10:54:00Z",
+      "ingested_at": "2026-07-20T10:54:02Z",
+      "session_id": "ses_demo_0055",
+      "user_ref": "usr_hmac_0055",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0055",
+        "span_id": "span-0055",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 155,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000038",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0056",
+      "occurred_at": "2026-07-20T10:55:00Z",
+      "ingested_at": "2026-07-20T10:55:02Z",
+      "session_id": "ses_demo_0056",
+      "user_ref": "usr_hmac_0056",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0056",
+        "span_id": "span-0056",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 156,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000039",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0057",
+      "occurred_at": "2026-07-20T10:56:00Z",
+      "ingested_at": "2026-07-20T10:56:02Z",
+      "session_id": "ses_demo_0057",
+      "user_ref": "usr_hmac_0057",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0057",
+        "span_id": "span-0057",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 157,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000003a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0058",
+      "occurred_at": "2026-07-20T10:57:00Z",
+      "ingested_at": "2026-07-20T10:57:02Z",
+      "session_id": "ses_demo_0058",
+      "user_ref": "usr_hmac_0058",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0058",
+        "span_id": "span-0058",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 158,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000003b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0059",
+      "occurred_at": "2026-07-20T10:58:00Z",
+      "ingested_at": "2026-07-20T10:58:02Z",
+      "session_id": "ses_demo_0059",
+      "user_ref": "usr_hmac_0059",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0059",
+        "span_id": "span-0059",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 159,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000003c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0060",
+      "occurred_at": "2026-07-20T10:59:00Z",
+      "ingested_at": "2026-07-20T10:59:02Z",
+      "session_id": "ses_demo_0060",
+      "user_ref": "usr_hmac_0060",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0060",
+        "span_id": "span-0060",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 160,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.14"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000003d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0061",
+      "occurred_at": "2026-07-20T10:00:00Z",
+      "ingested_at": "2026-07-20T10:00:02Z",
+      "session_id": "ses_demo_0061",
+      "user_ref": "usr_hmac_0061",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0061",
+        "span_id": "span-0061",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 161,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000003e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0062",
+      "occurred_at": "2026-07-20T10:01:00Z",
+      "ingested_at": "2026-07-20T10:01:02Z",
+      "session_id": "ses_demo_0062",
+      "user_ref": "usr_hmac_0062",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0062",
+        "span_id": "span-0062",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 162,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000003f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0063",
+      "occurred_at": "2026-07-20T10:02:00Z",
+      "ingested_at": "2026-07-20T10:02:02Z",
+      "session_id": "ses_demo_0063",
+      "user_ref": "usr_hmac_0063",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0063",
+        "span_id": "span-0063",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 163,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000040",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0064",
+      "occurred_at": "2026-07-20T10:03:00Z",
+      "ingested_at": "2026-07-20T10:03:02Z",
+      "session_id": "ses_demo_0064",
+      "user_ref": "usr_hmac_0064",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0064",
+        "span_id": "span-0064",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 164,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000041",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0065",
+      "occurred_at": "2026-07-20T10:04:00Z",
+      "ingested_at": "2026-07-20T10:04:02Z",
+      "session_id": "ses_demo_0065",
+      "user_ref": "usr_hmac_0065",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0065",
+        "span_id": "span-0065",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 165,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000042",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0066",
+      "occurred_at": "2026-07-20T10:05:00Z",
+      "ingested_at": "2026-07-20T10:05:02Z",
+      "session_id": "ses_demo_0066",
+      "user_ref": "usr_hmac_0066",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0066",
+        "span_id": "span-0066",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 166,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000043",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0067",
+      "occurred_at": "2026-07-20T10:06:00Z",
+      "ingested_at": "2026-07-20T10:06:02Z",
+      "session_id": "ses_demo_0067",
+      "user_ref": "usr_hmac_0067",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0067",
+        "span_id": "span-0067",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 167,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000044",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0068",
+      "occurred_at": "2026-07-20T10:07:00Z",
+      "ingested_at": "2026-07-20T10:07:02Z",
+      "session_id": "ses_demo_0068",
+      "user_ref": "usr_hmac_0068",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0068",
+        "span_id": "span-0068",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 168,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000045",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0069",
+      "occurred_at": "2026-07-20T10:08:00Z",
+      "ingested_at": "2026-07-20T10:08:02Z",
+      "session_id": "ses_demo_0069",
+      "user_ref": "usr_hmac_0069",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0069",
+        "span_id": "span-0069",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 169,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000046",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0070",
+      "occurred_at": "2026-07-20T10:09:00Z",
+      "ingested_at": "2026-07-20T10:09:02Z",
+      "session_id": "ses_demo_0070",
+      "user_ref": "usr_hmac_0070",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0070",
+        "span_id": "span-0070",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 170,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000047",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0071",
+      "occurred_at": "2026-07-20T10:10:00Z",
+      "ingested_at": "2026-07-20T10:10:02Z",
+      "session_id": "ses_demo_0071",
+      "user_ref": "usr_hmac_0071",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0071",
+        "span_id": "span-0071",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 171,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000048",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0072",
+      "occurred_at": "2026-07-20T10:11:00Z",
+      "ingested_at": "2026-07-20T10:11:02Z",
+      "session_id": "ses_demo_0072",
+      "user_ref": "usr_hmac_0072",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0072",
+        "span_id": "span-0072",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 172,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000049",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0073",
+      "occurred_at": "2026-07-20T10:12:00Z",
+      "ingested_at": "2026-07-20T10:12:02Z",
+      "session_id": "ses_demo_0073",
+      "user_ref": "usr_hmac_0073",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0073",
+        "span_id": "span-0073",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 173,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000004a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0074",
+      "occurred_at": "2026-07-20T10:13:00Z",
+      "ingested_at": "2026-07-20T10:13:02Z",
+      "session_id": "ses_demo_0074",
+      "user_ref": "usr_hmac_0074",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0074",
+        "span_id": "span-0074",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 174,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000004b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0075",
+      "occurred_at": "2026-07-20T10:14:00Z",
+      "ingested_at": "2026-07-20T10:14:02Z",
+      "session_id": "ses_demo_0075",
+      "user_ref": "usr_hmac_0075",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0075",
+        "span_id": "span-0075",
+        "operation": "agent.run",
+        "status": "error",
+        "latency_ms": 175,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000004c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0076",
+      "occurred_at": "2026-07-20T10:15:00Z",
+      "ingested_at": "2026-07-20T10:15:02Z",
+      "session_id": "ses_demo_0076",
+      "user_ref": "usr_hmac_0076",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0076",
+        "span_id": "span-0076",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 176,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000004d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0077",
+      "occurred_at": "2026-07-20T10:16:00Z",
+      "ingested_at": "2026-07-20T10:16:02Z",
+      "session_id": "ses_demo_0077",
+      "user_ref": "usr_hmac_0077",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0077",
+        "span_id": "span-0077",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 177,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000004e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0078",
+      "occurred_at": "2026-07-20T10:17:00Z",
+      "ingested_at": "2026-07-20T10:17:02Z",
+      "session_id": "ses_demo_0078",
+      "user_ref": "usr_hmac_0078",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0078",
+        "span_id": "span-0078",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 178,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000004f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0079",
+      "occurred_at": "2026-07-20T10:18:00Z",
+      "ingested_at": "2026-07-20T10:18:02Z",
+      "session_id": "ses_demo_0079",
+      "user_ref": "usr_hmac_0079",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0079",
+        "span_id": "span-0079",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 179,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000050",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0080",
+      "occurred_at": "2026-07-20T10:19:00Z",
+      "ingested_at": "2026-07-20T10:19:02Z",
+      "session_id": "ses_demo_0080",
+      "user_ref": "usr_hmac_0080",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0080",
+        "span_id": "span-0080",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 180,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000051",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0081",
+      "occurred_at": "2026-07-20T10:20:00Z",
+      "ingested_at": "2026-07-20T10:20:02Z",
+      "session_id": "ses_demo_0081",
+      "user_ref": "usr_hmac_0001",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0081",
+        "span_id": "span-0081",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 181,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000052",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0082",
+      "occurred_at": "2026-07-20T10:21:00Z",
+      "ingested_at": "2026-07-20T10:21:02Z",
+      "session_id": "ses_demo_0082",
+      "user_ref": "usr_hmac_0002",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0082",
+        "span_id": "span-0082",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 182,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000053",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0083",
+      "occurred_at": "2026-07-20T10:22:00Z",
+      "ingested_at": "2026-07-20T10:22:02Z",
+      "session_id": "ses_demo_0083",
+      "user_ref": "usr_hmac_0003",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0083",
+        "span_id": "span-0083",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 183,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000054",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0084",
+      "occurred_at": "2026-07-20T10:23:00Z",
+      "ingested_at": "2026-07-20T10:23:02Z",
+      "session_id": "ses_demo_0084",
+      "user_ref": "usr_hmac_0004",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0084",
+        "span_id": "span-0084",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 184,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000055",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0085",
+      "occurred_at": "2026-07-20T10:24:00Z",
+      "ingested_at": "2026-07-20T10:24:02Z",
+      "session_id": "ses_demo_0085",
+      "user_ref": "usr_hmac_0005",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0085",
+        "span_id": "span-0085",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 185,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000056",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0086",
+      "occurred_at": "2026-07-20T10:25:00Z",
+      "ingested_at": "2026-07-20T10:25:02Z",
+      "session_id": "ses_demo_0086",
+      "user_ref": "usr_hmac_0006",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0086",
+        "span_id": "span-0086",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 186,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000057",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0087",
+      "occurred_at": "2026-07-20T10:26:00Z",
+      "ingested_at": "2026-07-20T10:26:02Z",
+      "session_id": "ses_demo_0087",
+      "user_ref": "usr_hmac_0007",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0087",
+        "span_id": "span-0087",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 187,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000058",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0088",
+      "occurred_at": "2026-07-20T10:27:00Z",
+      "ingested_at": "2026-07-20T10:27:02Z",
+      "session_id": "ses_demo_0088",
+      "user_ref": "usr_hmac_0008",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0088",
+        "span_id": "span-0088",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 188,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000059",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0089",
+      "occurred_at": "2026-07-20T10:28:00Z",
+      "ingested_at": "2026-07-20T10:28:02Z",
+      "session_id": "ses_demo_0089",
+      "user_ref": "usr_hmac_0009",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0089",
+        "span_id": "span-0089",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 189,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000005a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0090",
+      "occurred_at": "2026-07-20T10:29:00Z",
+      "ingested_at": "2026-07-20T10:29:02Z",
+      "session_id": "ses_demo_0090",
+      "user_ref": "usr_hmac_0010",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0090",
+        "span_id": "span-0090",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 190,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000005b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0091",
+      "occurred_at": "2026-07-20T10:30:00Z",
+      "ingested_at": "2026-07-20T10:30:02Z",
+      "session_id": "ses_demo_0091",
+      "user_ref": "usr_hmac_0011",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0091",
+        "span_id": "span-0091",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 191,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000005c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0092",
+      "occurred_at": "2026-07-20T10:31:00Z",
+      "ingested_at": "2026-07-20T10:31:02Z",
+      "session_id": "ses_demo_0092",
+      "user_ref": "usr_hmac_0012",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0092",
+        "span_id": "span-0092",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 192,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000005d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0093",
+      "occurred_at": "2026-07-20T10:32:00Z",
+      "ingested_at": "2026-07-20T10:32:02Z",
+      "session_id": "ses_demo_0093",
+      "user_ref": "usr_hmac_0013",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0093",
+        "span_id": "span-0093",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 193,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000005e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0094",
+      "occurred_at": "2026-07-20T10:33:00Z",
+      "ingested_at": "2026-07-20T10:33:02Z",
+      "session_id": "ses_demo_0094",
+      "user_ref": "usr_hmac_0014",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0094",
+        "span_id": "span-0094",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 194,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000005f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0095",
+      "occurred_at": "2026-07-20T10:34:00Z",
+      "ingested_at": "2026-07-20T10:34:02Z",
+      "session_id": "ses_demo_0095",
+      "user_ref": "usr_hmac_0015",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0095",
+        "span_id": "span-0095",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 195,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000060",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0096",
+      "occurred_at": "2026-07-20T10:35:00Z",
+      "ingested_at": "2026-07-20T10:35:02Z",
+      "session_id": "ses_demo_0096",
+      "user_ref": "usr_hmac_0016",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0096",
+        "span_id": "span-0096",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 196,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000061",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0097",
+      "occurred_at": "2026-07-20T10:36:00Z",
+      "ingested_at": "2026-07-20T10:36:02Z",
+      "session_id": "ses_demo_0097",
+      "user_ref": "usr_hmac_0017",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0097",
+        "span_id": "span-0097",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 197,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000062",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0098",
+      "occurred_at": "2026-07-20T10:37:00Z",
+      "ingested_at": "2026-07-20T10:37:02Z",
+      "session_id": "ses_demo_0098",
+      "user_ref": "usr_hmac_0018",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0098",
+        "span_id": "span-0098",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 198,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000063",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0099",
+      "occurred_at": "2026-07-20T10:38:00Z",
+      "ingested_at": "2026-07-20T10:38:02Z",
+      "session_id": "ses_demo_0099",
+      "user_ref": "usr_hmac_0019",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0099",
+        "span_id": "span-0099",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 199,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000064",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0100",
+      "occurred_at": "2026-07-20T10:39:00Z",
+      "ingested_at": "2026-07-20T10:39:02Z",
+      "session_id": "ses_demo_0100",
+      "user_ref": "usr_hmac_0020",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0100",
+        "span_id": "span-0100",
+        "operation": "agent.run",
+        "status": "error",
+        "latency_ms": 200,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000065",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0101",
+      "occurred_at": "2026-07-20T10:40:00Z",
+      "ingested_at": "2026-07-20T10:40:02Z",
+      "session_id": "ses_demo_0001",
+      "user_ref": "usr_hmac_0021",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0101",
+        "span_id": "span-0101",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 201,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000066",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0102",
+      "occurred_at": "2026-07-20T10:41:00Z",
+      "ingested_at": "2026-07-20T10:41:02Z",
+      "session_id": "ses_demo_0002",
+      "user_ref": "usr_hmac_0022",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0102",
+        "span_id": "span-0102",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 202,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000067",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0103",
+      "occurred_at": "2026-07-20T10:42:00Z",
+      "ingested_at": "2026-07-20T10:42:02Z",
+      "session_id": "ses_demo_0003",
+      "user_ref": "usr_hmac_0023",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0103",
+        "span_id": "span-0103",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 203,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000068",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0104",
+      "occurred_at": "2026-07-20T10:43:00Z",
+      "ingested_at": "2026-07-20T10:43:02Z",
+      "session_id": "ses_demo_0004",
+      "user_ref": "usr_hmac_0024",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0104",
+        "span_id": "span-0104",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 204,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000069",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0105",
+      "occurred_at": "2026-07-20T10:44:00Z",
+      "ingested_at": "2026-07-20T10:44:02Z",
+      "session_id": "ses_demo_0005",
+      "user_ref": "usr_hmac_0025",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0105",
+        "span_id": "span-0105",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 205,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000006a",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0106",
+      "occurred_at": "2026-07-20T10:45:00Z",
+      "ingested_at": "2026-07-20T10:45:02Z",
+      "session_id": "ses_demo_0006",
+      "user_ref": "usr_hmac_0026",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0106",
+        "span_id": "span-0106",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 206,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000006b",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0107",
+      "occurred_at": "2026-07-20T10:46:00Z",
+      "ingested_at": "2026-07-20T10:46:02Z",
+      "session_id": "ses_demo_0007",
+      "user_ref": "usr_hmac_0027",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0107",
+        "span_id": "span-0107",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 207,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000006c",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0108",
+      "occurred_at": "2026-07-20T10:47:00Z",
+      "ingested_at": "2026-07-20T10:47:02Z",
+      "session_id": "ses_demo_0008",
+      "user_ref": "usr_hmac_0028",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0108",
+        "span_id": "span-0108",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 208,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000006d",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0109",
+      "occurred_at": "2026-07-20T10:48:00Z",
+      "ingested_at": "2026-07-20T10:48:02Z",
+      "session_id": "ses_demo_0009",
+      "user_ref": "usr_hmac_0029",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0109",
+        "span_id": "span-0109",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 209,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000006e",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0110",
+      "occurred_at": "2026-07-20T10:49:00Z",
+      "ingested_at": "2026-07-20T10:49:02Z",
+      "session_id": "ses_demo_0010",
+      "user_ref": "usr_hmac_0030",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0110",
+        "span_id": "span-0110",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 210,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-00000000006f",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0111",
+      "occurred_at": "2026-07-20T10:50:00Z",
+      "ingested_at": "2026-07-20T10:50:02Z",
+      "session_id": "ses_demo_0011",
+      "user_ref": "usr_hmac_0031",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0111",
+        "span_id": "span-0111",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 211,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000070",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0112",
+      "occurred_at": "2026-07-20T10:51:00Z",
+      "ingested_at": "2026-07-20T10:51:02Z",
+      "session_id": "ses_demo_0012",
+      "user_ref": "usr_hmac_0032",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0112",
+        "span_id": "span-0112",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 212,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000071",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0113",
+      "occurred_at": "2026-07-20T10:52:00Z",
+      "ingested_at": "2026-07-20T10:52:02Z",
+      "session_id": "ses_demo_0013",
+      "user_ref": "usr_hmac_0033",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0113",
+        "span_id": "span-0113",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 213,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000072",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0114",
+      "occurred_at": "2026-07-20T10:53:00Z",
+      "ingested_at": "2026-07-20T10:53:02Z",
+      "session_id": "ses_demo_0014",
+      "user_ref": "usr_hmac_0034",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0114",
+        "span_id": "span-0114",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 214,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000073",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0115",
+      "occurred_at": "2026-07-20T10:54:00Z",
+      "ingested_at": "2026-07-20T10:54:02Z",
+      "session_id": "ses_demo_0015",
+      "user_ref": "usr_hmac_0035",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0115",
+        "span_id": "span-0115",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 215,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000074",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0116",
+      "occurred_at": "2026-07-20T10:55:00Z",
+      "ingested_at": "2026-07-20T10:55:02Z",
+      "session_id": "ses_demo_0016",
+      "user_ref": "usr_hmac_0036",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0116",
+        "span_id": "span-0116",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 216,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000075",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0117",
+      "occurred_at": "2026-07-20T10:56:00Z",
+      "ingested_at": "2026-07-20T10:56:02Z",
+      "session_id": "ses_demo_0017",
+      "user_ref": "usr_hmac_0037",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0117",
+        "span_id": "span-0117",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 217,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000076",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0118",
+      "occurred_at": "2026-07-20T10:57:00Z",
+      "ingested_at": "2026-07-20T10:57:02Z",
+      "session_id": "ses_demo_0018",
+      "user_ref": "usr_hmac_0038",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0118",
+        "span_id": "span-0118",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 218,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000077",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0119",
+      "occurred_at": "2026-07-20T10:58:00Z",
+      "ingested_at": "2026-07-20T10:58:02Z",
+      "session_id": "ses_demo_0019",
+      "user_ref": "usr_hmac_0039",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0119",
+        "span_id": "span-0119",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 219,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "signal_id": "30000000-0000-7000-8000-000000000078",
+      "org_id": "3f654879-23a8-49f1-889f-f198438e393a",
+      "source_type": "ai_trace",
+      "source_event_id": "demo:ai_trace:0120",
+      "occurred_at": "2026-07-20T10:59:00Z",
+      "ingested_at": "2026-07-20T10:59:02Z",
+      "session_id": "ses_demo_0020",
+      "user_ref": "usr_hmac_0040",
+      "cohort_refs": [
+        "enterprise_trial"
+      ],
+      "payload": {
+        "trace_id": "trace-0120",
+        "span_id": "span-0120",
+        "operation": "agent.run",
+        "status": "ok",
+        "latency_ms": 220,
+        "prompt_tokens": 20,
+        "completion_tokens": 10,
+        "cost_usd": "0.08"
+      },
+      "provenance": {
+        "connector": "demo_loader",
+        "source_uri": "dataset://agent_traces.json",
+      "checksum_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  ]
+}

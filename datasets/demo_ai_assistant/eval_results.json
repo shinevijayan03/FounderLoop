@@ -1,0 +1,749 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "demo-ai-assistant-v1",
+  "label": "synthetic_demo_only",
+  "evaluation_id": "5e4dc14f-ece5-4969-8024-b78ec78c0339",
+  "rubric_version": "arena-v1",
+  "declared_metrics": {
+    "A": {
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "sample_size": 30
+    },
+    "B": {
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "sample_size": 30
+    },
+    "C": {
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "sample_size": 30
+    }
+  },
+  "records": [
+    {
+      "case_id": "case-001",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-002",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-003",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-004",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-005",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-006",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-007",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-008",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-009",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-010",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-011",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-012",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-013",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-014",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-015",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-016",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-017",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-018",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-019",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-020",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-021",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-022",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-023",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-024",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-025",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-026",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-027",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-028",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-029",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-030",
+      "variant": "A",
+      "task_completion_rate": "0.76",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.08",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-001",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-002",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-003",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-004",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-005",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-006",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-007",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-008",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-009",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-010",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-011",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-012",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-013",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-014",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-015",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-016",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-017",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-018",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-019",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-020",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-021",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-022",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-023",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-024",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-025",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-026",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-027",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-028",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-029",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-030",
+      "variant": "B",
+      "task_completion_rate": "0.84",
+      "agent_failure_rate": "0",
+      "cost_per_completed_task_usd": "0.14",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-001",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-002",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-003",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-004",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-005",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-006",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-007",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-008",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-009",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-010",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-011",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-012",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-013",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-014",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-015",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-016",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-017",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-018",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-019",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-020",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-021",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-022",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-023",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-024",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-025",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-026",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-027",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-028",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-029",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    },
+    {
+      "case_id": "case-030",
+      "variant": "C",
+      "task_completion_rate": "0.92",
+      "agent_failure_rate": "0.04",
+      "cost_per_completed_task_usd": "0.39",
+      "groundedness": "0.94"
+    }
+  ]
+}

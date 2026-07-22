@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+build/
+dist/
+dist-wheel-audit/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Local runtime state and secrets
+.env
+.env.*
+!.env.example
+.founderloop/
+state/
+artifacts/
+*.db
+*.db-shm
+*.db-wal
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "demo-ai-assistant-v1",
+  "label": "synthetic_demo_only",
+  "seed": 20260722,
+  "generator_commit": "phase5-fixture-v1",
+  "organization_id": "3f654879-23a8-49f1-889f-f198438e393a",
+  "joined_cost_total_usd": "20.70",
+  "record_counts": {
+    "feedback_comments.json": 50,
+    "interview_transcripts.json": 10,
+    "telemetry_events.json": 500,
+    "agent_traces.json": 120,
+    "finops_billing.json": 120,
+    "eval_results.json": 90
+  },
+  "checksums_sha256": {
+    "feedback_comments.json": "08d6057e29602c7d9ca144ce5b67cf8ade409712ab772c5011b8c99c246eb8eb",
+    "interview_transcripts.json": "0d75f67fa4992029bee05c4db05da6ac5914af667b0302c0a1a8056c5acf4cba",
+    "telemetry_events.json": "6b9d9a6700d2cee817fdec206b854e8a122ad0fa08ba6a687bfa3a3360dcda0c",
+    "agent_traces.json": "e80a109e4f659cfbf50535e3e097d221d6ddb56a19f3156c2912b11602d2a532",
+    "finops_billing.json": "c5984fffe8ca50e629a3f89b5c3e8e134cf2fe70cbeb93d46aca19d9d2e8d1e3",
+    "eval_results.json": "7282923d2eea1e1b756e4ddfb83c192f5e43aaa2faff8979939a12923a3ffb61"
+  },
+  "declared_changes": {
+    "activation_change": {"method": "relative", "value": "0.31"},
+    "wau_change": {"method": "relative", "value": "0.18"},
+    "w4_retention_change": {"method": "point", "value": "-0.12"},
+    "satisfaction_change": {"method": "point", "value": "-0.08"},
+    "cost_change": {"method": "relative", "value": "0.37"}
+  },
+  "feedback_baseline": {
+    "negative_feedback_count": 21,
+    "context_switching_negative_feedback_count": 13,
+    "context_switching_negative_feedback_share": "13/21"
+  },
+  "arena_baseline": {
+    "completion_rates": {"A": "0.76", "B": "0.84", "C": "0.92"},
+    "a_to_c_gain_percentage_points": "16",
+    "c_agent_failure_rate": "0.04",
+    "cost_per_completed_task_usd": {"A": "0.08", "B": "0.14", "C": "0.39"},
+    "expected_verdict": "ITERATE",
+    "selected_variant": "C"
+  },
+  "disclaimer": "Controlled synthetic evidence for deterministic plumbing and decision validation only; not a production finding."
+}

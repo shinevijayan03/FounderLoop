@@ -1,0 +1,45 @@
+{
+  "description": "L5 autonomous organization lifecycle hooks: context loading, subagent handoff quality, and deterministic completion gates.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/hooks/session_start_context.py\"",
+            "commandWindows": "py -3 -c \"import subprocess,runpy,pathlib;r=subprocess.check_output(['git','rev-parse','--show-toplevel'],text=True).strip();runpy.run_path(str(pathlib.Path(r)/'.codex/hooks/session_start_context.py'),run_name='__main__')\"",
+            "timeout": 20,
+            "statusMessage": "Loading autonomous organization context"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/hooks/subagent_stop_contract.py\"",
+            "commandWindows": "py -3 -c \"import subprocess,runpy,pathlib;r=subprocess.check_output(['git','rev-parse','--show-toplevel'],text=True).strip();runpy.run_path(str(pathlib.Path(r)/'.codex/hooks/subagent_stop_contract.py'),run_name='__main__')\"",
+            "timeout": 20,
+            "statusMessage": "Checking subagent handoff"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/hooks/stop_quality_gate.py\"",
+            "commandWindows": "py -3 -c \"import subprocess,runpy,pathlib;r=subprocess.check_output(['git','rev-parse','--show-toplevel'],text=True).strip();runpy.run_path(str(pathlib.Path(r)/'.codex/hooks/stop_quality_gate.py'),run_name='__main__')\"",
+            "timeout": 1900,
+            "statusMessage": "Running six deterministic completion gates"
+          }
+        ]
+      }
+    ]
+  }
+}

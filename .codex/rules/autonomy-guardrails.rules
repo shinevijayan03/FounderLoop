@@ -1,0 +1,45 @@
+# Guardrails for high-autonomy sessions.
+# These rules intentionally target a small set of catastrophic operations.
+# Project-local rules load only when the project's .codex layer is trusted.
+
+prefix_rule(
+    pattern = ["git", "push", "--force"],
+    decision = "prompt",
+    justification = "Force-push can destroy shared history. Use a normal push or explicitly approve the exceptional operation.",
+    match = ["git push --force", "git push --force origin main"],
+)
+
+prefix_rule(
+    pattern = ["git", "reset", "--hard"],
+    decision = "prompt",
+    justification = "Hard reset can destroy uncommitted user work. Inspect git status and use a targeted restore when possible.",
+    match = ["git reset --hard", "git reset --hard HEAD~1"],
+)
+
+prefix_rule(
+    pattern = ["git", "clean", "-fd"],
+    decision = "prompt",
+    justification = "Recursive clean deletes untracked files. Review candidates with `git clean -nd` first.",
+    match = ["git clean -fd", "git clean -fdx"],
+)
+
+prefix_rule(
+    pattern = ["terraform", "destroy"],
+    decision = "prompt",
+    justification = "Infrastructure destruction requires explicit human authorization.",
+    match = ["terraform destroy", "terraform destroy -auto-approve"],
+)
+
+prefix_rule(
+    pattern = ["kubectl", "delete"],
+    decision = "prompt",
+    justification = "Cluster resource deletion may be destructive and requires review.",
+    match = ["kubectl delete pod app", "kubectl delete namespace production"],
+)
+
+prefix_rule(
+    pattern = ["docker", "system", "prune"],
+    decision = "prompt",
+    justification = "System prune can remove unrelated local images, containers, and caches.",
+    match = ["docker system prune", "docker system prune -af"],
+)

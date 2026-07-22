@@ -1,0 +1,20 @@
+# Project-scoped Codex configuration.
+# Intentionally inherits model, approval policy, and sandbox policy from the user's
+# global ~/.codex/config.toml so this organization can sit on top of your preferred
+# maximum-capability profile without overriding it.
+
+project_doc_max_bytes = 65536
+file_opener = "vscode"
+
+[agents]
+max_threads = 8
+max_depth = 1
+job_max_runtime_seconds = 3600
+interrupt_message = true
+
+[features]
+hooks = true
+multi_agent = true
+
+[history]
+persistence = "save-all"

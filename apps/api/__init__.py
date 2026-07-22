@@ -1,0 +1,5 @@
+"""FastAPI boundary for FounderLoop."""
+
+from apps.api.main import create_app
+
+__all__ = ["create_app"]

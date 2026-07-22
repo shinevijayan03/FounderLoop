@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "policy": {
+    "block_on": [
+      "fail"
+    ],
+    "warn_on_unconfigured_commands": true,
+    "stop_hook_max_auto_continuations": 1
+  },
+  "gates": {
+    "scope_diff": {
+      "enabled": true,
+      "hard": true,
+      "forbidden_paths": [
+        ".env",
+        ".env.local",
+        "id_rsa",
+        "id_ed25519"
+      ],
+      "max_changed_files": 500
+    },
+    "code_quality": {
+      "enabled": true,
+      "hard": true,
+      "commands": [
+        ".venv\\Scripts\\python.exe -m ruff check founderloop apps/api tests evals scripts",
+        ".venv\\Scripts\\python.exe -m ruff format --check founderloop apps/api tests evals scripts",
+        ".venv\\Scripts\\python.exe -m mypy founderloop apps/api",
+        "npm run lint",
+        "npm run typecheck"
+      ],
+      "auto_detect": false
+    },
+    "tests": {
+      "enabled": true,
+      "hard": true,
+      "commands": [
+        ".venv\\Scripts\\python.exe -m pytest --cov=founderloop --cov=apps.api --cov-branch --cov-fail-under=85 -q",
+        "npm test",
+        ".venv\\Scripts\\python.exe -m build"
+      ],
+      "auto_detect": false
+    },
+    "security": {
+      "enabled": true,
+      "hard": true,
+      "commands": [
+        ".venv\\Scripts\\python.exe -m bandit -q -r founderloop apps/api scripts/benchmark_reference.py",
+        ".venv\\Scripts\\python.exe -m pip_audit"
+      ],
+      "scan_diff_for_secrets": true,
+      "secret_scan_excluded_paths": [
+        ".codex/quality-gates/gate_04_security.py",
+        "tests/test_execution_telemetry.py"
+      ]
+    },
+    "performance_gpu": {
+      "enabled": true,
+      "hard_when_required": true,
+      "commands": [
+        ".venv\\Scripts\\python.exe scripts/benchmark_reference.py"
+      ],
+      "gpu_smoke_command": "python .agents/skills/gpu-first-execution/scripts/gpu_smoke_test.py"
+    },
+    "documentation_memory": {
+      "enabled": true,
+      "hard_when_required": true,
+      "architecture_patterns": [
+        "src/",
+        "app/",
+        "services/",
+        "packages/",
+        "api/",
+        "models/",
+        "founderloop/",
+        "apps/"
+      ],
+      "acceptable_docs_patterns": [
+        "docs/",
+        "memory/",
+        "PROJECT_MEMORY.md",
+        "PHASE_STATUS.md",
+        "CONTEXT_INDEX.md"
+      ]
+    }
+  }
+}

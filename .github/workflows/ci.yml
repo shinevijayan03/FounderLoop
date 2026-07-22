@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m ruff check founderloop apps/api tests evals scripts
+      - run: python -m ruff format --check founderloop apps/api tests evals scripts
+      - run: python -m mypy founderloop apps/api
+      - run: python -m bandit -q -r founderloop apps/api scripts/benchmark_reference.py
+      - run: python -m pytest --cov=founderloop --cov=apps.api --cov-branch --cov-fail-under=85 -q
+
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run test:unit -- --run
+      - run: npm run build
+      # The pinned Next 14 line has a documented high advisory; block any critical issue.
+      - run: npm audit --omit=dev --audit-level=critical
+
+  containers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --file Dockerfile.api --tag founderloop-api:test .
+      - run: docker build --file apps/web/Dockerfile --tag founderloop-web:test apps/web

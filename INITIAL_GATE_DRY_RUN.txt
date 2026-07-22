@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-07-20T14:14:48.305608+00:00",
+  "results": [
+    {
+      "gate": "scope_diff",
+      "status": "pass",
+      "summary": "Diff hygiene passed for 0 changed/untracked files.",
+      "details": {
+        "count": 0,
+        "files": []
+      }
+    },
+    {
+      "gate": "code_quality",
+      "status": "warn",
+      "summary": "No code-quality command configured or auto-detected. Configure `.codex/quality-gates.json`.",
+      "details": {}
+    },
+    {
+      "gate": "tests",
+      "status": "warn",
+      "summary": "No test command configured or auto-detected. Add the canonical test command to `.codex/quality-gates.json`.",
+      "details": {}
+    },
+    {
+      "gate": "security",
+      "status": "pass",
+      "summary": "Built-in diff secret scan passed. No additional security command configured.",
+      "details": {}
+    },
+    {
+      "gate": "performance_gpu",
+      "status": "pass",
+      "summary": "No hard GPU or performance requirement is active for this task.",
+      "details": {}
+    },
+    {
+      "gate": "documentation_memory",
+      "status": "pass",
+      "summary": "Documentation and memory gate passed.",
+      "details": {
+        "docs_changed": false
+      }
+    }
+  ],
+  "summary": {
+    "pass": 4,
+    "warn": 2,
+    "fail": 0
+  }
+}
